@@ -843,7 +843,7 @@ html:not(.js) .faq__ac{opacity:1}
 /* botão flutuante de WhatsApp: só no celular */
 .wa-float{display:none}
 @media (max-width:860px){
-  .wa-float{position:fixed;z-index:45;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--color-cobalt);color:var(--color-pure-white);transition:transform .6s var(--ease-out),bottom .6s var(--ease-out)}
+  .wa-float{position:fixed;z-index:45;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:var(--color-pure-white);transition:transform .6s var(--ease-out),bottom .6s var(--ease-out)}
   .wa-float:active{transform:scale(.94)}
   html.has-cb .wa-float{bottom:calc(var(--cb-h,0px) + 28px + env(safe-area-inset-bottom,0px))}
 }
