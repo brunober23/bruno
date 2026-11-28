@@ -16,6 +16,28 @@
     targets.forEach(function (el) { el.classList.add('is-in'); });
   }
 
+  /* luz que segue o cursor (igual à do site principal) */
+  var fine = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  if (fine && !reduce) {
+    var glow = document.createElement('div');
+    glow.className = 'cursor-light';
+    glow.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(glow);
+    var tx = window.innerWidth / 2, ty = window.innerHeight / 2, x = tx, y = ty, seen = false, raf = 0;
+    var loop = function () {
+      x += (tx - x) * 0.16; y += (ty - y) * 0.16;
+      glow.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0)';
+      raf = (Math.abs(tx - x) + Math.abs(ty - y) > 0.3) ? requestAnimationFrame(loop) : 0;
+    };
+    window.addEventListener('pointermove', function (e) {
+      tx = e.clientX; ty = e.clientY;
+      if (!seen) { seen = true; x = tx; y = ty; glow.classList.add('is-on'); }
+      if (!raf) raf = requestAnimationFrame(loop);
+    }, { passive: true });
+    document.documentElement.addEventListener('pointerleave', function () { glow.classList.remove('is-on'); });
+    document.documentElement.addEventListener('pointerenter', function () { if (seen) glow.classList.add('is-on'); });
+  }
+
   /* nav flutuante */
   var nav = $('#lpnav');
   if (nav) {
