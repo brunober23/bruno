@@ -390,3 +390,17 @@ b{font-weight:500}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+/* ===================== 2b. como contratar ===================== */
+.hire{padding-top:4.5rem}
+.fmt-k{font-size:.9375rem;color:var(--muted);letter-spacing:-.01em}
+.formats .b-title{margin-bottom:0}
+.formats .benefit{gap:.5rem}
+.formats .benefit:last-child{background:var(--panel);border-color:transparent}
+.steps-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:3rem;padding-top:2rem;border-top:1px solid var(--edge);counter-reset:none}
+.steps-row li{display:grid;gap:4px;align-content:start}
+.steps-row .s{font-size:2.25rem;line-height:1;margin-bottom:.5rem;color:var(--ink)}
+.steps-row b{font-weight:500;font-size:1.125rem;letter-spacing:-.016em}
+.steps-row p{color:var(--muted)}
+@media(max-width:991px){.steps-row{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:2rem}}
+@media(max-width:767px){.steps-row{grid-template-columns:minmax(0,1fr)}}

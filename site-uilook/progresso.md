@@ -114,3 +114,15 @@ As peças 2 (Oferta), 3 (Prova) e 4 (Conversão) foram aprovadas pelos três cr�
   Nada de isomeet.com foi copiado (pessoas, imagens, nomes, números ou textos).
 - **Conteúdo:** mantido (serviços, soluções, 4 passos e preço do diagnóstico, MLP, números, FAQ, fundador, contato e links).
   O formulário do hero passou a ter um campo só ("Seu e-mail ou WhatsApp").
+
+## Rodada 8 — conteúdo para PMEs B2B, SEO e GEO (pedido do cliente)
+- **Público:** textos reescritos para donos e gestores de pequenas e médias empresas, em linguagem direta e com foco em
+  contratar UX/UI para um projeto específico ou um time sob demanda.
+- **Buscas-alvo:** "preciso de UX/UI", "preciso de um designer UX para um projeto", "product designer com conhecimento de IA",
+  "contratar designer UX/UI", "time de design terceirizado" e variações, distribuídas no título, H1, H2, FAQ e dados estruturados.
+- **Nova seção "Como contratar":** três formatos (por projeto, pacote de horas e diagnóstico por R$129,90) e quatro passos.
+- **FAQ:** 9 perguntas com respostas diretas (5 novas, de quem vai contratar, e as 4 originais em linguagem mais simples),
+  iguais no texto e no JSON-LD.
+- **Dados estruturados:** ProfessionalService com `knowsAbout`, público B2B, área atendida e catálogo de serviços; FAQPage; HowTo.
+- **GEO:** arquivo `llms.txt` com o resumo da empresa para assistentes de IA e `robots.txt` liberando os robôs de IA.
+- Nenhum preço ou número novo foi inventado: os valores citados são os que já existiam (R$129,90, 48 horas, 7 dias, 36, +60, 100%).
