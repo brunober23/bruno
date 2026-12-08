@@ -100,3 +100,17 @@ As peças 2 (Oferta), 3 (Prova) e 4 (Conversão) foram aprovadas pelos três cr�
   - painel do Diagnóstico que se abre com a rolagem
   - réguas desenhadas sob os números
 - **Decisão:** os arquivos de visual.app (capturas de produto, posts do blog e o código do hero) não foram copiados. Eles são propriedade da Visual e mostrariam o produto de outra empresa. A linguagem visual foi recriada com peças próprias.
+
+## Rodada 7 — nova interface e nova biblioteca de animações (pedido do cliente, fora do ciclo de críticos)
+- **UI substituída por completo** seguindo o novo sistema de design (estilo de isomeet.com): página branca, títulos em
+  Instrument Sans com letras em Instrument Serif itálico, pílulas pretas, palcos lavanda/menta/cinza e aro multicolorido
+  no formulário.
+- **Nova estrutura:** abertura com retrato e promessa → por que a UiLook (3 benefícios + resultados) → para quem (faixas
+  de fotos e categorias) → serviços com seletor *Produto novo / Produto existente* (UX, UI, IA e MLP; ou os 4 passos do
+  diagnóstico) → contato com formulário e dúvidas → fundador → convite final com fotos soltas → rodapé branco.
+- **Biblioteca de animações:** Lenis + GSAP/ScrollTrigger + Swiper 11 (carrossel de fotos sincronizado com o cartão de
+  identidade). O hero 3D em three.js, os orbes e o botão flutuante foram removidos.
+- **Imagens:** fotos do Unsplash (pessoas e detalhes de trabalho), foto real do fundador e mockups de interface próprios.
+  Nada de isomeet.com foi copiado (pessoas, imagens, nomes, números ou textos).
+- **Conteúdo:** mantido (serviços, soluções, 4 passos e preço do diagnóstico, MLP, números, FAQ, fundador, contato e links).
+  O formulário do hero passou a ter um campo só ("Seu e-mail ou WhatsApp").

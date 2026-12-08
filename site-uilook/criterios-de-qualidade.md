@@ -1,5 +1,8 @@
 # Critérios de qualidade — UiLook redesign
 
+> **Nota (08/12/2026):** estes critérios foram escritos para a linguagem anterior (creme, serifado fino e acento roxo). A interface atual segue `sistema-de-design.md` (linguagem branca com letras serifadas e palcos pastel). Antes de rodar um novo ciclo de críticos, os critérios precisam ser reescritos para a nova referência.
+
+
 Referências: o site atual (https://uilook.framer.website/), de onde vêm o conteúdo e a ordem
 das seções, e o sistema de design UILook oficial (`sistema-de-design.md`: catálogo editorial em
 papel creme), de onde vem a linguagem visual. Cada regra abaixo é um mecanismo que dá para
