@@ -69,6 +69,8 @@ b{font-weight:500}
 .nav-in{height:100%;max-width:calc(var(--max) + 2*var(--pad));margin-inline:auto;padding-inline:var(--pad);display:flex;align-items:center;gap:1.5rem}
 .brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:1.25rem;line-height:1;letter-spacing:-.04em}
 .brand svg{width:30px;height:30px}
+.brand picture{display:block;line-height:0}
+.brand-logo{display:block;height:30px;width:auto}
 .nav-div{width:1px;height:24px;background:rgba(0,0,0,.1)}
 .nav-links{display:flex;gap:2rem;font-size:1rem;letter-spacing:normal;color:var(--muted)}
 .nav-links a{transition:color .2s ease}
