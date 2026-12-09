@@ -404,3 +404,6 @@ b{font-weight:500}
 .steps-row p{color:var(--muted)}
 @media(max-width:991px){.steps-row{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:2rem}}
 @media(max-width:767px){.steps-row{grid-template-columns:minmax(0,1fr)}}
+
+/* palcos começam deslocados para os lados: não deixar a página rolar na horizontal */
+main{overflow-x:clip}
