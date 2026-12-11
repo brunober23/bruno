@@ -13,6 +13,13 @@
 - MLP (Minimum Lovable Product): primeira versão do produto pensada para encantar o cliente desde o primeiro uso.
 - Diagnóstico UX/UI: análise de um site, app ou sistema existente por R$129,90, entregue em até 48 horas, com plano de ação.
 
+## UX design (página dedicada)
+- Página: https://www.uilook.com.br/ux-design
+- O que é: UX design é o trabalho de entender como as pessoas usam um site, app ou sistema e desenhar a experiência para que consigam fazer o que precisam com facilidade.
+- Entregas: pesquisa com usuários e benchmarking, jornada do usuário, arquitetura de informação e sitemap, wireframes e protótipo navegável, testes de usabilidade.
+- Processo em 6 etapas: entender o negócio, pesquisar, mapear, desenhar, testar e entregar para o desenvolvimento.
+- Para quem: empreendedores e pequenas e médias empresas que precisam de um UX designer para um projeto, sem montar time interno.
+
 ## Como contratar
 1. Conte o projeto pelo WhatsApp ou pelo formulário do site.
 2. Receba escopo, prazo e valor, por projeto ou por pacote de horas.

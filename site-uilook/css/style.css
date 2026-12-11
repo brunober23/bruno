@@ -409,3 +409,6 @@ b{font-weight:500}
 
 /* palcos começam deslocados para os lados: não deixar a página rolar na horizontal */
 main{overflow-x:clip}
+.b-more{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-weight:500;color:var(--ink)}
+.b-more span{transition:transform .35s var(--ease)}
+.b-more:hover span{transform:translateX(4px)}

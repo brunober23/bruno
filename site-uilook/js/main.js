@@ -85,10 +85,11 @@
 
     // abertura: badge, título, texto, formulário e prova sobem em sequência; a foto cresce; o cartão entra pela esquerda
     var intro = gsap.timeline({ defaults: { ease: EASE } });
-    intro.from('[data-intro]', { y: 28, opacity: 0, duration: 1, stagger: 0.09 })
-      .from('[data-intro-media] .hero-main', { scale: 0.94, opacity: 0, duration: 1.2, ease: 'expo.out' }, 0.1)
-      .from('[data-intro-card]', { x: -40, opacity: 0, duration: 0.9 }, 0.55)
-      .from('.hero-dots', { opacity: 0, duration: 0.6 }, 0.8);
+    if ($('[data-intro]')) intro.from('[data-intro]', { y: 28, opacity: 0, duration: 1, stagger: 0.09 });
+    if ($('[data-intro-media] .hero-main')) intro.from('[data-intro-media] .hero-main', { scale: 0.94, opacity: 0, duration: 1.2, ease: 'expo.out' }, 0.1);
+    else if ($('[data-intro-media]')) intro.from('[data-intro-media]', { scale: 0.95, opacity: 0, duration: 1.2, ease: 'expo.out' }, 0.1);
+    if ($('[data-intro-card]')) intro.from('[data-intro-card]', { x: -40, opacity: 0, duration: 0.9 }, 0.55);
+    if ($('.hero-dots')) intro.from('.hero-dots', { opacity: 0, duration: 0.6 }, 0.8);
 
     // títulos e textos sobem ao entrar
     $$('[data-up]').forEach(function (el) {
@@ -133,7 +134,7 @@
     });
 
     // convite final: fotos soltas em parallax e entrada suave
-    $$('.tile').forEach(function (t) {
+    if ($('.closing')) $$('.tile').forEach(function (t) {
       var d = parseFloat(t.dataset.depth || 0.5);
       gsap.fromTo(t, { y: 120 * d }, { y: -120 * d, ease: 'none', scrollTrigger: { trigger: '.closing', start: 'top bottom', end: 'bottom top', scrub: true } });
       gsap.from(t, { opacity: 0, scale: 0.8, duration: 1, ease: EASE, scrollTrigger: { trigger: '.closing', start: 'top 75%', once: true } });
@@ -141,7 +142,9 @@
 
     // navegação: link da seção ativa
     $$('.nav-links a').forEach(function (a) {
-      var sec = document.querySelector(a.getAttribute('href'));
+      var href = a.getAttribute('href') || '';
+      if (href.charAt(0) !== '#' || href.length < 2) return;
+      var sec = document.getElementById(href.slice(1));
       if (!sec) return;
       ScrollTrigger.create({ trigger: sec, start: 'top 50%', end: 'bottom 50%', onToggle: function (s) { a.classList.toggle('is-active', s.isActive); } });
     });
