@@ -178,7 +178,7 @@
   var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
   function check(input) {
     var v = (input.value || '').trim(), msg = '';
-    if (input.type === 'radio') return true;
+    if (input.type === 'radio' || input.closest('[hidden]')) return true;
     if (!v) msg = 'Preencha este campo.';
     else if (input.type === 'email' && !emailRe.test(v)) msg = 'Informe um e-mail válido, como nome@empresa.com.br.';
     else if (input.name === 'E-mail ou WhatsApp' && !emailRe.test(v) && v.replace(/\D/g, '').length < 10) msg = 'Informe um e-mail ou um WhatsApp com DDD.';
@@ -191,6 +191,19 @@
   }
   $$('form[data-wa-form]').forEach(function (form) {
     var inputs = $$('input,textarea', form);
+    // opção "Outros": mostra o campo de texto só quando ela está marcada
+    $$('[data-other]', form).forEach(function (box) {
+      var radios = $$('input[type=radio]', box.closest('fieldset')), field = box.querySelector('input');
+      var sync = function (focus) {
+        var on = radios.some(function (r) { return r.checked && r.value === 'Outros'; });
+        box.hidden = !on;
+        if (!on) { box.removeAttribute('data-invalid'); field.removeAttribute('aria-invalid'); box.querySelector('.err').textContent = ''; }
+        else if (focus) field.focus({ preventScroll: true });
+        if (hasGsap) ScrollTrigger.refresh();
+      };
+      radios.forEach(function (r) { r.addEventListener('change', function () { sync(true); }); });
+      sync(false);
+    });
     inputs.forEach(function (i) { i.addEventListener('input', function () { if (i.hasAttribute('aria-invalid')) check(i); }); });
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
@@ -198,7 +211,7 @@
       inputs.forEach(function (i) { if (!check(i)) { ok = false; if (!first) first = i; } });
       if (!ok) { first.focus(); return; }
       var lines = ['Olá, vim pelo site da UiLook e gostaria de conversar.', ''];
-      inputs.forEach(function (i) { if (i.type === 'radio' && !i.checked) return; lines.push(i.name + ': ' + i.value.trim()); });
+      inputs.forEach(function (i) { if ((i.type === 'radio' && !i.checked) || i.closest('[hidden]')) return; lines.push(i.name + ': ' + i.value.trim()); });
       window.open(window.UILOOK_WA + '&text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
       var okEl = form.parentNode.querySelector('.form-ok');
       okEl.textContent = 'Recebemos! Abrimos o WhatsApp para continuar a conversa.';
