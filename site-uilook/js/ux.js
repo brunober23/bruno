@@ -64,9 +64,12 @@
     $$('[data-tilt]').forEach(function (c) {
       c.addEventListener('pointermove', function (e) {
         var r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
-        c.style.transform = 'perspective(900px) rotateX(' + (-y * 6).toFixed(2) + 'deg) rotateY(' + (x * 8).toFixed(2) + 'deg) translateY(-4px)';
+        // usa as propriedades rotate/translate (e não transform) para não brigar com as animações de entrada do GSAP
+        var rx = -y * 6, ry = x * 8, ang = Math.sqrt(rx * rx + ry * ry);
+        c.style.rotate = ang < 0.01 ? '0deg' : (rx / ang).toFixed(3) + ' ' + (ry / ang).toFixed(3) + ' 0 ' + ang.toFixed(2) + 'deg';
+        c.style.translate = '0 -4px';
       });
-      c.addEventListener('pointerleave', function () { c.style.transform = ''; });
+      c.addEventListener('pointerleave', function () { c.style.rotate = ''; c.style.translate = ''; });
     });
     // botões magnéticos
     $$('.btn, .btn-outline').forEach(function (b) {

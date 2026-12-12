@@ -20,6 +20,14 @@
 - Processo em 6 etapas: entender o negócio, pesquisar, mapear, desenhar, testar e entregar para o desenvolvimento.
 - Para quem: empreendedores e pequenas e médias empresas que precisam de um UX designer para um projeto, sem montar time interno.
 
+## UI design (página dedicada)
+- Página: https://www.uilook.com.br/ui-design
+- O que é: UI design é a criação do visual de um site, app ou sistema: telas, cores, tipografia, botões, ícones e componentes, para o produto ficar bonito, fácil de entender e alinhado à marca.
+- Entregas: design visual completo, layout responsivo para computador, tablet e celular, design system, protótipo navegável e identidade visual aplicada.
+- Processo em 6 etapas: entender a marca, definir a direção visual, desenhar as telas principais, adaptar o layout, prototipar e organizar o design system, entregar para o desenvolvimento.
+- Prazo: um site completo leva, em média, 7 dias. Arquivos entregues organizados no Figma.
+- Para quem: empreendedores e pequenas e médias empresas que precisam de um UI designer para um projeto ou para renovar o visual do produto.
+
 ## Como contratar
 1. Conte o projeto pelo WhatsApp ou pelo formulário do site.
 2. Receba escopo, prazo e valor, por projeto ou por pacote de horas.

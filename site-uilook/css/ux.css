@@ -5,10 +5,11 @@
 .eyebrow::before{content:"";width:18px;height:1.5px;background:currentColor}
 .center-head .eyebrow{margin-bottom:1rem}
 .nav-links a.is-current{color:var(--ink)}
+.ui-cross{margin-top:1.75rem}
 .btn-arrow{gap:10px}
 .btn-arrow .arr{display:inline-block;transition:transform .35s var(--ease)}
 .btn-arrow:hover .arr{transform:translateX(4px)}
-@media(pointer:fine){.btn,.btn-outline{transition:transform .35s var(--ease),background-color .25s ease,outline-color .25s ease,translate .35s var(--ease)}}
+@media(pointer:fine){.btn,.btn-outline{transition:background-color .25s ease,outline-color .25s ease,translate .35s var(--ease)}}
 
 /* ===================== hero ===================== */
 .ux-hero{padding-top:calc(72px + 3.5rem);padding-bottom:4.5rem;border-bottom:1px solid var(--edge);overflow-x:clip}
@@ -87,8 +88,8 @@
 .answer b{font-weight:500}
 .what-copy .lead{max-width:34rem}
 .facts{display:grid;gap:12px;margin-top:2rem}
-.facts li{display:flex;gap:12px;align-items:flex-start;padding:14px 18px;border-radius:18px;background:var(--panel);transition:background-color .3s ease,transform .35s var(--ease)}
-.facts li:hover{background:#ebebeb;transform:translateX(6px)}
+.facts li{display:flex;gap:12px;align-items:flex-start;padding:14px 18px;border-radius:18px;background:var(--panel);transition:background-color .3s ease,translate .35s var(--ease)}
+.facts li:hover{background:#ebebeb;translate:6px 0}
 .facts b{font-weight:500}
 .f-ico{font-size:1.1rem;line-height:1.4}
 .uxui{border-radius:24px;padding:24px;background:linear-gradient(170deg,#ecf7f1,#b3e2cf)}
@@ -126,9 +127,9 @@
 
 /* ===================== sinais ===================== */
 .sign-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.sign{position:relative;padding:2rem;border-radius:24px;border:1px solid rgba(0,0,0,.1);overflow:hidden;isolation:isolate;transition:border-color .3s ease,transform .45s var(--ease);--gx:50%;--gy:50%}
+.sign{position:relative;padding:2rem;border-radius:24px;border:1px solid rgba(0,0,0,.1);overflow:hidden;isolation:isolate;transition:border-color .3s ease,translate .45s var(--ease);--gx:50%;--gy:50%}
 .sign::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;background:radial-gradient(240px circle at var(--gx) var(--gy),rgba(229,215,255,.9),transparent 70%);transition:opacity .35s ease}
-.sign:hover{border-color:transparent;transform:translateY(-4px)}
+.sign:hover{border-color:transparent;translate:0 -4px}
 .sign:hover::before{opacity:1}
 .sign-ico{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--panel);margin-bottom:1.25rem;transition:background-color .3s ease,transform .45s var(--ease)}
 .sign-ico svg{width:24px;height:24px}
@@ -260,10 +261,10 @@
 
 /* ===================== resultados ===================== */
 .out-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:3rem}
-.out{padding:2rem;border-radius:24px;background:var(--panel);transition:transform .45s var(--ease),background-color .3s ease}
+.out{padding:2rem;border-radius:24px;background:var(--panel);transition:translate .45s var(--ease),background-color .3s ease}
 .out:nth-child(2){background:linear-gradient(#f7f3ff,#e5d7ff)}
 .out:nth-child(3){background:linear-gradient(170deg,#ecf7f1,#b3e2cf)}
-.out:hover{transform:translateY(-6px)}
+.out:hover{translate:0 -6px}
 .out h3{font-weight:500;font-size:1.25rem;letter-spacing:-.016em;margin-bottom:8px}
 .out p{color:#555}
 .ux-stats{margin-top:3.5rem;padding-top:2.25rem;border-top:1px solid var(--edge)}
@@ -275,7 +276,8 @@
 .formats .benefit.feature .fmt-k,.formats .benefit.feature p{color:#bdbdbd}
 .formats .benefit.feature .btn{background:#fff;color:#000;justify-self:start;margin-top:.75rem}
 .formats .benefit.feature .btn:hover{background:#e9e9e9}
-[data-tilt]{transform-style:preserve-3d;transition:transform .5s var(--ease),border-color .3s ease}
+.formats{perspective:900px}
+[data-tilt]{transform-style:preserve-3d;transition:rotate .5s var(--ease),translate .5s var(--ease),border-color .3s ease}
 .faq-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4rem;align-items:start}
 .faq-grid .lead{margin-top:1rem;max-width:24rem}
 .ux-faq .q h3{font-weight:400}
