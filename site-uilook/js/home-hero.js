@@ -2,6 +2,17 @@
    e micro interações que a pessoa também pode usar (resolver o atrito, trocar cor e raio, enviar a pergunta). */
 (function () {
   'use strict';
+  /* luz que segue o mouse nos cartões de benefício (igual aos sinais da página de UI) */
+  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    Array.prototype.slice.call(document.querySelectorAll('[data-glow]')).forEach(function (c) {
+      c.addEventListener('pointermove', function (e) {
+        var r = c.getBoundingClientRect();
+        c.style.setProperty('--gx', (e.clientX - r.left) + 'px');
+        c.style.setProperty('--gy', (e.clientY - r.top) + 'px');
+      });
+    });
+  }
+
   var hx = document.getElementById('hx');
   if (!hx) return;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

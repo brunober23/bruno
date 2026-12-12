@@ -204,6 +204,15 @@ html:not(.js) .hx-tabs{display:none}
 .hero .proof:hover .avatars img:nth-child(2){translate:0 -3px}
 .hero .pill-input:focus{box-shadow:0 0 0 1px rgba(0,0,0,.25),0 10px 26px -12px rgba(124,77,255,.55)}
 
+/* ---------- "Design que seu cliente entende": mesmo hover dos sinais da página de UI ---------- */
+.reasons .benefit{position:relative;overflow:hidden;isolation:isolate;transition:border-color .3s ease,translate .45s var(--ease);--gx:50%;--gy:50%}
+.reasons .benefit::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;background:radial-gradient(240px circle at var(--gx) var(--gy),rgba(229,215,255,.9),transparent 70%);transition:opacity .35s ease}
+.reasons .benefit:hover{border-color:transparent;translate:0 -4px!important}
+.reasons .benefit:hover::before{opacity:1}
+.reasons .b-ico{transition:background-color .3s ease,color .3s ease,transform .45s var(--ease)}
+.reasons .benefit:hover .b-ico{background:#000;color:#fff;transform:rotate(-8deg) scale(1.06)}
+@media(prefers-reduced-motion:reduce){.reasons .benefit,.reasons .b-ico{transition:none}.reasons .benefit:hover{translate:none!important}}
+
 /* ---------- responsivo ---------- */
 @media(max-width:1199px){
   .c-journey,.c-chat{width:15.5rem}
