@@ -418,3 +418,4 @@ main{overflow-x:clip}
 .b-more{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-weight:500;color:var(--ink)}
 .b-more span{transition:transform .35s var(--ease)}
 .b-more:hover span{transform:translateX(4px)}
+.form-ok a{color:inherit;text-decoration:underline;text-underline-offset:3px;margin-left:4px;white-space:nowrap}

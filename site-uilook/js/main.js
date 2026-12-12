@@ -210,11 +210,23 @@
       var ok = true, first = null;
       inputs.forEach(function (i) { if (!check(i)) { ok = false; if (!first) first = i; } });
       if (!ok) { first.focus(); return; }
-      var lines = ['Olá, vim pelo site da UiLook e gostaria de conversar.', ''];
-      inputs.forEach(function (i) { if ((i.type === 'radio' && !i.checked) || i.closest('[hidden]')) return; lines.push(i.name + ': ' + i.value.trim()); });
-      window.open(window.UILOOK_WA + '&text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+      // monta a mensagem com tudo o que a pessoa preencheu
+      var lines = ['Olá! Vim pelo site da UiLook e gostaria de conversar.', ''];
+      inputs.forEach(function (i) {
+        if ((i.type === 'radio' && !i.checked) || i.closest('[hidden]') || i.closest('[data-other]')) return;
+        var v = i.value.trim();
+        if (i.type === 'radio') {
+          var box = i.closest('fieldset') && i.closest('fieldset').querySelector('[data-other]');
+          var extra = box && !box.hidden ? box.querySelector('input').value.trim() : '';
+          if (extra) v = v + ' – ' + extra;
+        }
+        if (v) lines.push('*' + i.name + ':* ' + v);
+      });
+      var url = window.UILOOK_WA + '?text=' + encodeURIComponent(lines.join('\n'));
+      var w = window.open(url, '_blank');
+      if (w) { try { w.opener = null; } catch (e) {} } else { window.location.href = url; }
       var okEl = form.parentNode.querySelector('.form-ok');
-      okEl.textContent = 'Recebemos! Abrimos o WhatsApp para continuar a conversa.';
+      okEl.innerHTML = 'Recebemos! Abrimos o WhatsApp com a sua mensagem. <a href="' + url.replace(/"/g, '&quot;') + '" target="_blank" rel="noopener">Abrir de novo</a>';
       okEl.hidden = false; form.hidden = true;
       if (hasGsap) ScrollTrigger.refresh();
     });
