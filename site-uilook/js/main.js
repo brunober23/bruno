@@ -1,5 +1,5 @@
 /* UiLook — interações e animações
-   Biblioteca: Lenis (rolagem suave) + GSAP/ScrollTrigger (revelações e scroll) + Swiper 11 (carrossel do hero).
+   Biblioteca: Lenis (rolagem suave) + GSAP/ScrollTrigger (revelações e scroll). O hero da home tem script próprio (home-hero.js).
    Sem JS, ou com prefers-reduced-motion, todo o conteúdo fica visível e estático. */
 (function () {
   'use strict';
@@ -54,23 +54,6 @@
     try { history.pushState(null, '', id); } catch (_) {}
   });
 
-  /* ---------- Hero: carrossel de fotos + cartão sincronizado (Swiper) ---------- */
-  if (window.Swiper && $('.hero-main')) {
-    var info = new window.Swiper('.hero-second', {
-      direction: 'vertical', speed: 500, loop: true, allowTouchMove: false,
-      effect: 'creative',
-      creativeEffect: { prev: { opacity: 0, translate: [0, '0%', -200] }, next: { opacity: 0.3, translate: [0, '120%', -200] } }
-    });
-    var photos = new window.Swiper('.hero-main', {
-      speed: 600, loop: true, grabCursor: true, keyboard: { enabled: true },
-      autoplay: reduce ? false : { delay: 2500, disableOnInteraction: false, pauseOnMouseEnter: false },
-      pagination: { el: '.hero-dots', clickable: true },
-      a11y: { prevSlideMessage: 'Foto anterior', nextSlideMessage: 'Próxima foto', paginationBulletMessage: 'Ir para a foto {{index}}' }
-    });
-    photos.controller.control = info;
-    info.controller.control = photos;
-  }
-
   /* ---------- Contadores ---------- */
   function count(el) {
     var to = +el.dataset.count, pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
@@ -86,10 +69,9 @@
     // abertura: badge, título, texto, formulário e prova sobem em sequência; a foto cresce; o cartão entra pela esquerda
     var intro = gsap.timeline({ defaults: { ease: EASE } });
     if ($('[data-intro]')) intro.from('[data-intro]', { y: 28, opacity: 0, duration: 1, stagger: 0.09 });
-    if ($('[data-intro-media] .hero-main')) intro.from('[data-intro-media] .hero-main', { scale: 0.94, opacity: 0, duration: 1.2, ease: 'expo.out' }, 0.1);
-    else if ($('[data-intro-media]')) intro.from('[data-intro-media]', { scale: 0.95, opacity: 0, duration: 1.2, ease: 'expo.out' }, 0.1);
+    if ($('[data-intro-media]')) intro.from('[data-intro-media]', { scale: 0.95, opacity: 0, duration: 1.2, ease: 'expo.out' }, 0.1);
     if ($('[data-intro-card]')) intro.from('[data-intro-card]', { x: -40, opacity: 0, duration: 0.9 }, 0.55);
-    if ($('.hero-dots')) intro.from('.hero-dots', { opacity: 0, duration: 0.6 }, 0.8);
+    if ($('.hx-tabs')) intro.from('.hx-tabs', { y: 16, opacity: 0, duration: 0.8 }, 0.75);
 
     // títulos e textos sobem ao entrar
     $$('[data-up]').forEach(function (el) {
