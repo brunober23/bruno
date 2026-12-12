@@ -28,6 +28,14 @@
 - Prazo: um site completo leva, em média, 7 dias. Arquivos entregues organizados no Figma.
 - Para quem: empreendedores e pequenas e médias empresas que precisam de um UI designer para um projeto ou para renovar o visual do produto.
 
+## Product design com IA (página dedicada)
+- Página: https://www.uilook.com.br/product-design-ia
+- O que é: product design com IA é desenhar um produto digital usando inteligência artificial onde ela resolve um problema real do cliente, como responder dúvidas, resumir informações, recomendar conteúdos ou automatizar tarefas.
+- Entregas: consultoria de IA (onde a IA traz resultado e onde não traz), personalização da experiência do usuário, IA integrada a sites, apps e sistemas (assistentes, resumos, busca inteligente), microsaas inteligente e validação com usuários e MLP (Minimum Lovable Product).
+- Processo em 6 etapas: entender o negócio, mapear oportunidades, desenhar a experiência, prototipar, testar com usuários e entregar para o desenvolvimento.
+- Escopo: a UiLook faz o product design (estratégia, experiência, telas, protótipo e testes) e entrega tudo documentado para o time de desenvolvimento, incluindo o comportamento esperado da IA.
+- Para quem: empresas que buscam "product designer com conhecimento de IA" para criar um produto com IA ou colocar IA no produto que já têm.
+
 ## Como contratar
 1. Conte o projeto pelo WhatsApp ou pelo formulário do site.
 2. Receba escopo, prazo e valor, por projeto ou por pacote de horas.

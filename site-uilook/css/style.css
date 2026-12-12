@@ -73,9 +73,9 @@ b{font-weight:500}
 .brand-logo{display:block;height:30px;width:auto}
 .nav-div{width:1px;height:24px;background:rgba(0,0,0,.1)}
 .nav-links{display:flex;gap:2rem;font-size:1rem;letter-spacing:normal;color:var(--muted)}
-.nav-links a{transition:color .2s ease}
+.nav-links a{white-space:nowrap;transition:color .2s ease}
 .nav-links a:hover,.nav-links a.is-active{color:var(--ink)}
-.nav-cta{margin-left:auto}
+.nav-cta{margin-left:auto;white-space:nowrap}
 .menu-btn{display:none;margin-left:auto;width:44px;height:44px;border:0;border-radius:50%;background:var(--panel);position:relative}
 .menu-btn i,.menu-btn i::before{position:absolute;left:50%;width:16px;height:1.5px;background:var(--ink);transition:transform .3s var(--ease)}
 .menu-btn i{top:50%;transform:translate(-50%,-3px)}
@@ -87,6 +87,7 @@ b{font-weight:500}
 .menu-panel nav{display:flex;flex-direction:column}
 .menu-panel nav a{display:flex;align-items:center;min-height:52px;border-bottom:1px solid var(--edge);font-size:1.125rem}
 .menu-panel .btn{margin-top:20px;width:100%}
+@media(max-width:1099px){.nav-links{gap:1.5rem}.nav-links .nav-opt{display:none}}
 @media(max-width:991px){.nav-links,.nav-div{display:none}}
 @media(max-width:767px){.nav-cta{display:none}.menu-btn{display:block}}
 
