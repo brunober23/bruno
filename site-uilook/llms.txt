@@ -53,3 +53,13 @@
 - WhatsApp: +55 41 99807-3814
 - LinkedIn: https://www.linkedin.com/company/uilook/
 - Instagram: https://www.instagram.com/uilook.digital
+
+<!-- blog:inicio -->
+## Blog
+- Página: https://www.uilook.com.br/blog (artigos de UX, UI e design com IA)
+- RSS: https://www.uilook.com.br/blog/rss.xml
+- [5 sinais de que seu site está perdendo clientes por falta de UX](https://www.uilook.com.br/blog/sinais-site-perdendo-clientes-ux): Visitas que não viram contato, carrinho abandonado e muitas dúvidas no WhatsApp: veja os sinais de que o seu site precisa de UX design.
+- [Design system: o que é e quando sua empresa precisa de um](https://www.uilook.com.br/blog/design-system-o-que-e): Entenda o que é um design system, o que ele inclui e quando vale a pena criar um para o site, app ou sistema da sua empresa.
+- [Como usar IA no seu produto digital sem complicar a experiência](https://www.uilook.com.br/blog/ia-no-produto-digital): Inteligência artificial pode deixar seu site, app ou sistema mais útil. Veja como escolher onde aplicar IA sem confundir o seu cliente.
+- [Freelancer, agência ou time sob demanda: como contratar design](https://www.uilook.com.br/blog/como-contratar-design-ux-ui): Compare freelancer, agência, time interno e time de design sob demanda e descubra o melhor jeito de contratar UX/UI para o seu projeto.
+<!-- blog:fim -->

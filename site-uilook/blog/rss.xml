@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog da UiLook</title>
+    <link>https://www.uilook.com.br/blog</link>
+    <description>Artigos de UX design, UI design e design com IA para pequenas e médias empresas.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Sat, 19 Dec 2026 12:00:00 -0300</lastBuildDate>
+    <atom:link href="https://www.uilook.com.br/blog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>5 sinais de que seu site está perdendo clientes por falta de UX</title>
+      <link>https://www.uilook.com.br/blog/sinais-site-perdendo-clientes-ux</link>
+      <guid isPermaLink="true">https://www.uilook.com.br/blog/sinais-site-perdendo-clientes-ux</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 -0300</pubDate>
+      <category>UX design</category>
+      <description>Visitas que não viram contato, carrinho abandonado e muitas dúvidas no WhatsApp: veja os sinais de que o seu site precisa de UX design.</description>
+    </item>
+    <item>
+      <title>Design system: o que é e quando sua empresa precisa de um</title>
+      <link>https://www.uilook.com.br/blog/design-system-o-que-e</link>
+      <guid isPermaLink="true">https://www.uilook.com.br/blog/design-system-o-que-e</guid>
+      <pubDate>Sat, 19 Dec 2026 11:00:00 -0300</pubDate>
+      <category>UI design</category>
+      <description>Entenda o que é um design system, o que ele inclui e quando vale a pena criar um para o site, app ou sistema da sua empresa.</description>
+    </item>
+    <item>
+      <title>Como usar IA no seu produto digital sem complicar a experiência</title>
+      <link>https://www.uilook.com.br/blog/ia-no-produto-digital</link>
+      <guid isPermaLink="true">https://www.uilook.com.br/blog/ia-no-produto-digital</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 -0300</pubDate>
+      <category>Design com IA</category>
+      <description>Inteligência artificial pode deixar seu site, app ou sistema mais útil. Veja como escolher onde aplicar IA sem confundir o seu cliente.</description>
+    </item>
+    <item>
+      <title>Freelancer, agência ou time sob demanda: como contratar design</title>
+      <link>https://www.uilook.com.br/blog/como-contratar-design-ux-ui</link>
+      <guid isPermaLink="true">https://www.uilook.com.br/blog/como-contratar-design-ux-ui</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Produto e negócio</category>
+      <description>Compare freelancer, agência, time interno e time de design sob demanda e descubra o melhor jeito de contratar UX/UI para o seu projeto.</description>
+    </item>
+  </channel>
+</rss>
