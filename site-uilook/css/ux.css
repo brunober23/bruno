@@ -283,7 +283,7 @@
 .faq-grid .lead{margin-top:1rem;max-width:24rem}
 .ux-faq .q h3{font-weight:400}
 @media(max-width:991px){.faq-grid{grid-template-columns:minmax(0,1fr);gap:2.5rem}}
-.emblem img{width:62px;height:auto}
+.emblem img{height:20px;width:auto}
 .back-home{margin-top:2rem;color:var(--muted)}
 .back-home a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 
